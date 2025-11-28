@@ -1,7 +1,7 @@
 {
-  "name": "crossover-api-gateway",
+  "name": "kong",
   "version": "1.0.0",
-  "description": "Crossover API Gateway - Justice League Edition",
+  "description": "Crossover API Gateway - Kong Edition",
   "main": "src/index.js",
   "type": "module",
   "scripts": {
